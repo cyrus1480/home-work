@@ -1,0 +1,74 @@
+ nav ul{
+display: flex;
+justify-content:space-around;
+list-style-type: none;
+background-color: rgb(37, 35, 35);
+padding: 15px;
+align-items: center;
+margin-top: 10px;
+margin-left: 60px;
+margin-right: 60px;
+color: gainsboro;
+}
+body{
+background-color: black;
+}
+h1{
+color: white;font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+font-size: 50px;
+}
+p{color: gray;
+    font-size: 20px;
+}
+button{
+    padding: 15px;
+    padding-right: 55px;
+    padding-left: 55px;
+    background-color:rgb(18, 180, 18);
+    color: aliceblue;
+}
+.flex{
+ display: flex;
+ flex-direction: row;
+align-items: center;
+
+}
+.zero{
+    border-radius: 100%;
+    padding: 90px;
+    width: 300px;
+    height: 300px;
+}
+footer ul{
+    color:rgb(199, 190, 190);
+    display: flex;
+    justify-content:space-evenly;
+    list-style-type: none;
+}
+.one{
+border: 1px solid  rgb(37, 35, 35); 
+padding: 10px 20px; 
+}
+.two{border: 1px solid  rgb(37, 35, 35); 
+padding: 10px 20px }
+.three{border: 1px solid  rgb(37, 35, 35); 
+padding: 10px 20px }
+.four{border: 1px solid  rgb(37, 35, 35); 
+padding: 10px 20px }
+.five{border: 1px solid  rgb(37, 35, 35); 
+padding: 10px 20px }
+.ten{
+margin-left: 200px;
+margin-bottom: 50px;
+}
+footer{
+    margin-left: 200px;
+}
+h5{color: aliceblue;
+margin-top: 10px;
+font-size: 25px;
+font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+
